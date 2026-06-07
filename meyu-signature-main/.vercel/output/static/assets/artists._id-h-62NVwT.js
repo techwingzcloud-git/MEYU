@@ -1,0 +1,1 @@
+import{j as e}from"./index-DoE3acML.js";const o=({error:t})=>e.jsx("div",{className:"container-luxe py-32 text-center",children:e.jsxs("p",{className:"text-muted-foreground",children:["Couldn't load this artist: ",t.message]})});export{o as errorComponent};

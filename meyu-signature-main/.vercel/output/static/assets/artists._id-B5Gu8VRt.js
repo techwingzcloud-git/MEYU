@@ -1,0 +1,1 @@
+import{j as t,L as s}from"./index-DoE3acML.js";const o=()=>t.jsxs("div",{className:"container-luxe py-32 text-center",children:[t.jsx("h1",{className:"font-display text-4xl",children:"Artist not found"}),t.jsx(s,{to:"/artists",className:"mt-6 inline-block text-gold tracking-luxe text-xs",children:"Back to artists"})]});export{o as notFoundComponent};

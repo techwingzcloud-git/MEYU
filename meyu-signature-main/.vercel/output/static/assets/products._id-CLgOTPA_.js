@@ -1,0 +1,1 @@
+import{j as e}from"./index-DoE3acML.js";const r=({error:t})=>e.jsx("div",{className:"container-luxe py-32 text-center",children:e.jsxs("p",{className:"text-muted-foreground",children:["Couldn't load this piece: ",t.message]})});export{r as errorComponent};
